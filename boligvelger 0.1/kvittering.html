@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lilleby Hage · Valget ditt er sendt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="start.html">EIER</a>
+      <ol class="stepper" aria-label="Fremdrift">
+        <li class="is-done">Velg</li>
+        <li class="is-done">Sammenlign</li>
+        <li class="is-done">Ranger</li>
+        <li class="is-done">Send</li>
+      </ol>
+    </div>
+  </header>
+
+  <!-- 09 · Kvittering og tidslinje -->
+  <main class="container page">
+    <div class="check-badge" aria-hidden="true">✓</div>
+    <h1 class="page-title" style="margin-bottom: var(--space-6)">Valget ditt er sendt</h1>
+
+    <div class="two-col">
+      <div class="stack">
+        <section class="card">
+          <dl class="receipt">
+            <dt>Mottatt</dt><dd>1.12.2026 kl. 10:42</dd>
+            <dt>Ditt valg</dt><dd id="ditt-valg">1. B-402 · 2. A-302 · 3. C-105</dd>
+            <dt>Køplass</dt><dd>Nr. 12 av 100</dd>
+            <dt>Referanse</dt><dd>EIER-8F3K-12</dd>
+          </dl>
+          <p class="receipt-note">Kopi er sendt til e-posten din.</p>
+        </section>
+        <a class="btn btn-outline btn-block" href="ranger.html">Endre valget før fristen</a>
+      </div>
+
+      <section class="card">
+        <h2 style="margin-bottom: var(--space-5)">Hva skjer nå?</h2>
+        <ol class="timeline">
+          <li class="is-done"><span class="timeline__dot"></span>
+            <div class="timeline__head"><h3>Valget er sendt</h3><span>I dag</span></div>
+            <p>Du kan endre valget frem til fristen.</p></li>
+          <li class="is-next"><span class="timeline__dot"></span>
+            <div class="timeline__head"><h3>Fordeling</h3><span>Fre 4.12 kl. 12</span></div>
+            <p>Boligene fordeles etter køplass. Du får svar på SMS og e-post samme dag.</p></li>
+          <li><span class="timeline__dot"></span>
+            <div class="timeline__head"><h3>Tilbud</h3><span>7.–9.12</span></div>
+            <p>Du får tilbud på én leilighet og har 3 dager på å svare.</p></li>
+          <li class="is-next is-highlight"><span class="timeline__dot"></span>
+            <div class="timeline__head"><h3>Kontrakt med BankID</h3><span>Innen 14.12</span></div>
+            <p>Du signerer digitalt med BankID her i Boligvelgeren.</p>
+            <a class="link-arrow" href="signering.html">Slik signerer du →</a></li>
+          <li><span class="timeline__dot"></span>
+            <div class="timeline__head"><h3>Byggeperiode</h3><span>Jan. 2027–aug. 2028</span></div>
+            <p>Du får jevnlige oppdateringer om byggingen.</p></li>
+          <li><span class="timeline__dot"></span>
+            <div class="timeline__head"><h3>Innflytting</h3><span>Aug. 2028</span></div>
+            <p>Overtakelse og nøkler. Nøyaktig dato kommer i kontrakten.</p></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

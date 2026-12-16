@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lilleby Hage · Nærområdet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="start.html">EIER</a>
+      <ol class="stepper" aria-label="Fremdrift">
+        <li class="is-active" aria-current="step">Velg</li>
+        <li>Sammenlign</li>
+        <li>Ranger</li>
+        <li>Send</li>
+      </ol>
+    </div>
+  </header>
+
+  <!-- Sketch · Nærområdet -->
+  <main class="container page">
+    <a class="back-link" href="leilighet.html" data-back>← Tilbake</a>
+    <h1 class="page-title">Nærområdet</h1>
+    <p class="page-sub">Gangtid fra Lilleby Hage</p>
+
+    <div class="two-col two-col--wide-left">
+      <div class="map" role="img" aria-label="Kart over nærområdet med gangtider">
+        <div class="map__park"></div>
+        <div class="map__road" style="left:0; right:0; top:58%; height:6%"></div>
+        <div class="map__road" style="left:33%; top:0; bottom:0; width:5%"></div>
+        <div class="map__road" style="left:74%; top:58%; bottom:0; width:5%"></div>
+        <span class="map__pin" style="left:13%; top:14%">🚇 9 min</span>
+        <span class="map__pin" style="left:17%; top:40%">🛒 3 min</span>
+        <span class="map__pin" style="left:84%; top:20%">🌳 1 min</span>
+        <span class="map__pin map__pin--home" style="left:50%; top:47%">🏡 Lilleby Hage</span>
+        <span class="map__pin" style="left:15%; top:78%">🧸 4 min</span>
+        <span class="map__pin" style="left:52%; top:75%">🚌 2 min</span>
+        <span class="map__pin" style="left:90%; top:85%">🏫 6 min</span>
+      </div>
+
+      <div class="stack">
+        <section class="card">
+          <ul class="places" style="margin:0">
+            <li><span class="places__icon">🌳</span><span>Park og lekeplass<small>80 m</small></span><span class="places__time">1 min</span></li>
+            <li><span class="places__icon">🚌</span><span>Bussholdeplass<small>Linje 31 og 37 · 160 m</small></span><span class="places__time">2 min</span></li>
+            <li><span class="places__icon">🛒</span><span>Dagligvare<small>250 m</small></span><span class="places__time">3 min</span></li>
+            <li><span class="places__icon">🧸</span><span>Barnehage<small>300 m</small></span><span class="places__time">4 min</span></li>
+            <li><span class="places__icon">🏫</span><span>Barneskole<small>450 m</small></span><span class="places__time">6 min</span></li>
+            <li><span class="places__icon">🚇</span><span>T-bane<small>750 m</small></span><span class="places__time">9 min</span></li>
+          </ul>
+        </section>
+        <div class="note note--warm">
+          <strong>Når bygget står ferdig (2028)</strong>
+          <p>Nytt torg med kafé og en ny barnehage i nabokvartalet.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
